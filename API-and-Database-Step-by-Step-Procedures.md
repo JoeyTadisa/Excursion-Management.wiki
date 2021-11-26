@@ -2,7 +2,7 @@
 Description: Currently, remote database is hosted on clever-cloud.com but it is necessary to localised the database on our machine for unit testing. Whenever there is a database update, our local should also be updated so that it is sync to the repo.
 
 To apply on the local branch: 
-1. Once you know that the api change associated to the database changed is already updated on the master/main do **git checkout main**, **git pull**
+1. Once you know that the api change associated to the database change is already updated on the master/main do **git checkout main**, **git pull**
 2. Open MySQL Workbench
 3. Open Localhost connection
 4. Go to Administration and Click '**Data Import/Restore**'
