@@ -8,7 +8,7 @@ To apply on the local branch:
 4. Go to Administration and Click '**Data Import/Restore**'
 5. Go to **Import to Disk**
 6. Choose **Import from Self-Contained File**
-7. Import  _Excursion-Management/project/database/bdbarmr9bpoyjedn4yyi v5.sql_
+7. Import  _Excursion-Management/project/database/bdbarmr9bpoyjedn4yyi v6.sql_
 8. Create new database by clicking "new". But if you do not want to create a new database, just choose a database to replaced to and proceed to the next step. However, creating a new database is recommended to preserve a backup and for tracing 
 9. Make sure that the **dropdown** on the bottom part of the window before the **start import** button is set to **Dump Structure and Data**
 10. **Click Start Import**
