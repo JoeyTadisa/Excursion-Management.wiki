@@ -1,5 +1,5 @@
 
-**Problem:** If only 1 branch is being used for the entire development, making a pull request using this branch will display all commit history, even the commits that has already been merged. This leads to confusion on the reviewer and brings merge conflict possibility. 
+**Problem:** If only 1 branch is being used for the entire development, making a pull request using this branch will display all commit history, even the commits that has already been merged. This leads to confusion on the reviewer and brings merge conflict possibilities. 
 <br/>
 <br/>
 **Solution:** Cherry-picking the commits for the current change and putting it to a temporary branch for pull-request
