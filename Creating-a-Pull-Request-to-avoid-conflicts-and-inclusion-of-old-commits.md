@@ -1,10 +1,12 @@
 
-
-
-<br/>Expected Result: In your Pull Request, past commits or old commit history should not appear. What should appear are only the files and commits of your current change. 
+**Problem:** If only 1 branch is being used for the entire development, making a pull request using this branch will display all commit history, even the commits that has already been merged. This leads to confusion on the reviewer and brings merge conflict possibility. 
+<br/>
+**Solution:** Cherry-picking the commits for the current change and putting it to a temporary branch for pull-request
+<br/>
+**Expected Result:** In your Pull Request, past commits or old commit history should not appear. What should appear are only the files and commits of your current change. 
 <br/>
 <br/>
-Advantages: 
+**Advantages: **
 1. To avoid possibility of conflicts
 2. To make it easier for the reviewer to review your changes (without the presence of old commit history)
 3. To make commit history clean
