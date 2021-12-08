@@ -7,7 +7,7 @@
 <br/>
 **Expected Result:** In your Pull Request, past commits or old commit history should not appear. What should appear are only the files and commits of your current change. 
 <br/>
-<br/>
+
 **Advantages: **
 1. To avoid possibility of conflicts
 2. To make it easier for the reviewer to review your changes (without the presence of old commit history)
