@@ -1,3 +1,14 @@
+
+<br/>Expected Result: In your Pull Request, past commits or old commit history should not appear. What should appear are only the files and commits of your current change. 
+<br/>
+<br/>
+Advantages: 
+1. To avoid possibility of conflicts
+2. To make it easier for the reviewer to review your changes (without the presence of old commit history)
+3. To make commit history clean
+
+<br/>
+<br/>
 <br/>**1. make sure you are in web-rest-client branch** 
 <br/>**2. git log**
 <br/>_This is to see all the commits you did in your branch or to see the commit history of your branch_
@@ -23,4 +34,3 @@
 <br/>- git branch --delete fix/some-branch-for-new-feature
 <br/>17. The person who will merge can delete the remote or origin counterpart
 
-<br/>Expected Result: In your PR, past commits or commit history should not appear. What should appear are only the files and commits of your current change.
